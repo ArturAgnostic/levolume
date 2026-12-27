@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Политика конфиденциальности расширения LeVolume: локальная обработка звука и хранение настроек.">
-  <title>LeVolume — Политика конфиденциальности</title>
+  <meta name="description" content="LeVolume privacy policy: on-device audio processing and local settings storage.">
+  <title>LeVolume — Privacy Policy</title>
   <style>
     :root { color-scheme: dark; font: 16px/1.75 system-ui, sans-serif; background: #101316; color: #dce6e2; }
     body { margin: 0; }
@@ -22,46 +22,46 @@
 </head>
 <body><main>
   <div class="brand">LeVolume</div>
-  <h1>Политика конфиденциальности</h1>
-  <p class="muted">Дата обновления: 26 декабря 2026 года. Издатель: ArturAgnostic.</p>
-  <p class="summary">LeVolume обрабатывает звук выбранной вкладки на устройстве пользователя. Расширение не записывает аудио в файлы, не отправляет аудио или настройки разработчику и не использует аналитику или рекламу.</p>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Last updated: December 27, 2026. Publisher: ArturAgnostic.</p>
+  <p class="summary">LeVolume processes audio from a user-selected tab on the user's device. The extension does not record audio to files, send audio or settings to the developer, or use advertising or analytics.</p>
 
-  <h2>1. Какие данные обрабатываются</h2>
+  <h2>1. Data processed</h2>
   <ul>
-    <li><strong>Звук выбранной вкладки.</strong> После включения обработки пользователем расширение получает аудиопоток вкладки и использует его для эквалайзера, регулировки громкости, компрессии и ограничения пиков. Аудиосэмплы временно находятся в оперативной памяти для обработки и воспроизведения; постоянные аудиозаписи не создаются.</li>
-    <li><strong>Название и идентификатор вкладки.</strong> Используются для выбора источника звука, управления подключением и отображения названия текущей вкладки в подсказке интерфейса. Они не сохраняются в настройках и не передаются разработчику. Расширение не формирует журнал посещённых страниц и не запрашивает доступ к истории браузера.</li>
-    <li><strong>Настройки и пользовательские пресеты.</strong> Параметры обработки, состояния переключателей, названия и содержимое профилей и пресетов сохраняются в локальном хранилище расширения в браузере.</li>
+    <li><strong>Audio from the selected tab.</strong> After the user enables processing, the extension receives the tab's audio stream for equalization, volume control, compression and peak limiting. Audio samples are temporarily held in memory for processing and playback; no persistent audio recordings are created.</li>
+    <li><strong>Tab title and identifier.</strong> These are used to select the audio source, manage its connection and show the current tab title in an interface tooltip. They are not saved in settings or sent to the developer. The extension does not create a browsing-history log or request access to the browser's history API.</li>
+    <li><strong>Settings and user-created presets.</strong> Audio parameters, switch states, and the names and contents of profiles and presets are saved in the extension's local browser storage.</li>
   </ul>
-  <p>В Firefox обработка выполняется через доступные аудио- и видеоплееры страницы. Расширение проверяет источники этих плееров для определения возможности подключения; сведения об источниках не отправляются разработчику и не сохраняются в журнал.</p>
+  <p>In Firefox, processing connects to supported audio and video players on the page. The extension checks player sources to determine whether a connection is supported. Source information is not sent to the developer or logged.</p>
 
-  <h2>2. Для чего используются данные</h2>
-  <p>Данные используются только для функций LeVolume: обработки и воспроизведения звука, управления выбранной вкладкой, сохранения и восстановления пользовательских настроек. Даже когда информация не покидает устройство, её локальная обработка описывается в этой политике.</p>
+  <h2>2. How data is used</h2>
+  <p>Data is used only for LeVolume's features: processing and playing audio, managing the selected tab, and saving and restoring user settings. This policy describes local data handling even when information does not leave the device.</p>
 
-  <h2>3. Передача данных и сторонние сервисы</h2>
-  <p>Расширение не передаёт аудиопоток, сведения о вкладке, настройки или пресеты на сервер разработчика либо третьим лицам. В расширении отсутствуют рекламные и аналитические SDK, регистрация пользователей и подключение к облачным сервисам обработки звука. Разработчик не получает доступа к прослушиваемому аудио.</p>
-  <p>LeVolume не продаёт данные, не использует их для рекламы, профилирования, определения платёжеспособности или кредитования. Использование данных соответствует политике Chrome Web Store в отношении пользовательских данных, включая требования Limited Use: данные используются исключительно для заявленных пользовательских функций расширения.</p>
+  <h2>3. Data sharing and third-party services</h2>
+  <p>The extension does not send audio streams, tab information, settings or presets to developer servers or third parties. It contains no advertising or analytics SDKs, user registration or cloud audio-processing services. The developer does not receive access to the audio you listen to.</p>
+  <p>LeVolume does not sell data or use it for advertising, profiling, creditworthiness or lending. Its use of data complies with the Chrome Web Store User Data Policy, including the Limited Use requirements: data is used solely for the extension's disclosed user-facing features.</p>
 
-  <h2>4. Разрешения браузера</h2>
+  <h2>4. Browser permissions</h2>
   <ul>
-    <li><strong>tabCapture (Chrome):</strong> получение аудиопотока выбранной вкладки после включения обработки пользователем.</li>
-    <li><strong>offscreen (Chrome):</strong> обработка и воспроизведение аудио независимо от открытого или закрытого всплывающего окна расширения.</li>
-    <li><strong>activeTab:</strong> временный доступ к выбранной вкладке после действия пользователя, включая её название; в Firefox также используется для подключения к медиаплеерам страницы.</li>
-    <li><strong>scripting (Firefox):</strong> подключение обработчика к доступным аудио- и видеоплеерам выбранной страницы.</li>
-    <li><strong>storage:</strong> локальное хранение настроек, профилей и пресетов.</li>
+    <li><strong>tabCapture (Chrome):</strong> receives the selected tab's audio stream after the user enables processing.</li>
+    <li><strong>offscreen (Chrome):</strong> processes and plays audio whether the extension popup is open or closed.</li>
+    <li><strong>activeTab:</strong> provides temporary access to the selected tab after a user action, including its title. In Firefox it also supports connecting to media players on the page.</li>
+    <li><strong>scripting (Firefox):</strong> connects the processor to supported audio and video players on the selected page.</li>
+    <li><strong>storage:</strong> stores settings, profiles and presets locally.</li>
   </ul>
-  <p>LeVolume не запрашивает доступ к микрофону или камере.</p>
+  <p>LeVolume does not request microphone or camera access.</p>
 
-  <h2>5. Хранение, экспорт и удаление</h2>
-  <p>Аудио обрабатывается временно в памяти. Остановка обработки прекращает применение звуковых эффектов; в Chrome она также останавливает захват аудиопотока вкладки. В Firefox соединение с медиаплеером может сохраняться для обычного воспроизведения до перезагрузки страницы.</p>
-  <p>Настройки хранятся локально между сеансами браузера. Пользователь может удалить отдельные профили и пресеты, сбросить текущие параметры или удалить расширение для удаления его локальных настроек.</p>
-  <p>По команде «Экспорт» создаётся JSON-файл с текущими настройками, профилями и пресетами. Аудио и сведения о вкладках в него не включаются. При импорте выбранный пользователем файл читается локально. Экспортированные файлы остаются в выбранном пользователем месте и удаляются отдельно; их передача другим людям осуществляется самим пользователем.</p>
+  <h2>5. Retention, export and deletion</h2>
+  <p>Audio is processed temporarily in memory. Stopping processing stops applying the audio effects; in Chrome it also stops capture of the tab's audio stream. In Firefox, the connection to a media player may remain for normal playback until the page is reloaded.</p>
+  <p>Settings remain locally between browser sessions. You can delete individual profiles and presets, reset current audio settings, or uninstall the extension to remove its local settings.</p>
+  <p>Export creates a JSON file containing current settings, profiles and presets. It contains no audio or tab information. Import reads the file you select locally. Exported files remain in the location you chose and must be deleted separately. Sharing those files with other people is your own action.</p>
 
-  <h2>6. Страница политики и обращения</h2>
-  <p>Эта страница размещается на GitHub Pages. При её открытии GitHub может обрабатывать технические данные запроса в соответствии со своей <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">политикой конфиденциальности</a>. В странице нет встроенной аналитики.</p>
-  <p>Вопросы по LeVolume и этой политике можно направить через <a href="https://github.com/ArturAgnostic/levolume/issues">Issues репозитория LeVolume</a>. Публичные обращения видны другим пользователям; не включайте в них личные или конфиденциальные сведения.</p>
+  <h2>6. This policy page and support</h2>
+  <p>This page is hosted on GitHub Pages. When you open it, GitHub may process technical request information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. This page contains no embedded analytics.</p>
+  <p>For questions about LeVolume or this policy, use <a href="https://github.com/ArturAgnostic/levolume/issues">the LeVolume repository's Issues page</a>. Public reports can be read by others; do not include personal or confidential information.</p>
 
-  <h2>7. Изменения политики</h2>
-  <p>При изменении обработки данных политика будет обновлена на этой странице с указанием новой даты. Описанные здесь правила относятся к текущим функциям LeVolume.</p>
+  <h2>7. Policy changes</h2>
+  <p>If data handling changes, this policy will be updated on this page with a revised date. The practices described here apply to LeVolume's current features.</p>
   <footer class="muted">LeVolume · ArturAgnostic</footer>
 </main></body>
 </html>
